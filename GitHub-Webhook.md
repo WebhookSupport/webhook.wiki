@@ -7,8 +7,7 @@
 - Notifies the creator with a @mention in an issue within the repository that outlines the protections that were added.
 
 ## Flow Diagram
-
-![Flow Diagram](assets/flowDiagram.png)
+![Flow Diagram](https://github.com/WebhookSupport/webhook/blob/main/assets/flowDiagram.png)
 
 ## Installations needed
 
