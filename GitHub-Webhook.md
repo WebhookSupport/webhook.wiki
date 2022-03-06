@@ -1,7 +1,5 @@
 [![webhook](https://github.com/WebhookSupport/webhook/actions/workflows/workflow.yml/badge.svg)](https://github.com/WebhookSupport/webhook/actions/workflows/workflow.yml)
 
-# GitHub Webhook
-
 ## What does this project do?
 
 - A webhook that listens for GitHub organization repository events to know when a repository has been created.
